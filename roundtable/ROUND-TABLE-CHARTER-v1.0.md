@@ -13,7 +13,7 @@ The barrier is not technical — it is social coordination. This charter is the 
 Inspired by the Hieros-CADMIES synthesis: ancient sacred stone (Fort Saint Angelo) and organic mycelial network.
 
 - **The Stone (Immutable Core):** the seven principles of Article I: interoperability, neutrality of stewardship, forkability, people-governed consensus, community enforcement, preservation of history, non-exploitation. Amendment requires the full Article III process (6-month comment, sustained opposition blocks).
-- **The Mycelium (Adaptive Layer):** technical standards, seat composition, voting mechanics, funding models, operational procedures. Open to rapid evolution by Seated Members through a lightweight, documented, versioned process — sorcha-ritual, flowing, growing.
+- **The Mycelium (Adaptive Layer):** technical standards, seat composition, voting mechanics, funding models, operational procedures. Open to rapid evolution by Seated Members through a lightweight, documented, versioned process — searchable, flowing, growing.
 
 The Stone guards the philosophy. The Mycelium adapts the implementation. Seated Organizations may freely shape the latter; the former changes only when the community demands it.
 
@@ -27,9 +27,9 @@ Values-vetted organizations: foundations, privacy-oriented companies, open-resea
 Examples (aspirational, not seated): Sentient Foundation, Proton, EFF-type orgs, CERN-family research bodies (open physics, community first).
 
 ### Arthurs
-Individuals of established public standing whose reputation is the collateral. One voice seat, one vote — but a loud one. They are the trusted elders: communicators, scientists, educators, builders. Can outweigh a voice when the community needs one but cannot block one.
+Individuals of established public standing whose reputation is the collateral. One voice seat, one vote — but a loud one. They are the trusted elders: communicators, scientists, educators, builders. Their counsel carries weight, but their vote weighs the same as any other seat.
 
 Nominee: *Dr. Rupert Rebentisch (Mycelium of Knowledge) — Nominated, not seated. Consent required.*
 
 ### Heralds
-Elected individuals representing the General Signatories. They hold no other power than the recall houses Selected by rough consensus of active signatories, 2-year terms, staggered.
+Elected individuals representing the General Signatories. They hold one power: the recall. Selected by rough consensus of active signatories, 2-year terms, staggered.
