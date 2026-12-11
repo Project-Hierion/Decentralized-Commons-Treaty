@@ -14,9 +14,9 @@ The internet was designed as an open network, yet power concentrated in a handfu
 
 | Piece | File | What it is |
 |-------|------|------------|
-| **The Treaty** | [](Decentralized%20Commons%20Treaty.md) | Principles, technical standards, governance, ratification |
-| **The Oath** | [](roundtable/THE-OATH-v1.0.md) | The sworn commitments and Gate Tests — who may sit |
-| **The Table** | [](roundtable/ROUND-TABLE-CHARTER-v1.0.md) + [](roundtable/LAW-OF-THE-TABLE-v1.0.md) | Seats, powers, limits, recall, succession |
+| **The Treaty** | [Decentralized Commons Treaty.md](Decentralized%20Commons%20Treaty.md) | Principles, technical standards, governance, ratification |
+| **The Oath** | [THE-OATH-v1.0.md](roundtable/THE-OATH-v1.0.md) | The sworn commitments and Gate Tests — who may sit |
+| **The Table** | [ROUND-TABLE-CHARTER-v1.0.md](roundtable/ROUND-TABLE-CHARTER-v1.0.md) + [LAW-OF-THE-TABLE-v1.0.md](roundtable/LAW-OF-THE-TABLE-v1.0.md) | Seats, powers, limits, recall, succession |
 
 ## The Table in One Breath
 
