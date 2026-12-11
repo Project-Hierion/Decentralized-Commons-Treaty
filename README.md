@@ -1,47 +1,101 @@
 # The Decentralized Commons Treaty
+### ...and the Round Table
 
-> A non-commercial, community-governed social contract for the decentralized web — now with a Round Table: an open seat, forkable institution to defend it.
+A non-commercial, community-governed social contract for the decentralized web — now with the institution built to defend it.
 
-**The commons belongs to everyone. Protected against exploitation. Open for participation.**
+---
 
-This repository contains the Decentralized Commons Treaty — a social contract for an interoperable, resilient, people-governed decentralized web — and the Round Table, the coordination layer that lets aligned organizations and trusted individuals defend it together.
+## Notice of Public Commons
 
-## Why
+> This document is a work of the community, for the community.
+>
+> - You may share and distribute it freely.
+> - You may not sell it or use it commercially without the explicit consent of the active Signatories.
+> - You may propose amendments through the process defined in Article III.
+> - You may not publish modified versions as "The Decentralized Commons Treaty" — only the official version maintained by the Steward carries that name.
+>
+> Enforcement of these terms lies with the community, not with any court or legal system.
 
-The internet was designed as an open network, yet power concentrated in a handful of corporate platforms. Decentralized technologies exist but remain fragmented silos. The barrier is not technical — it is social coordination.
+---
 
-## The Three Pieces
+## The Problem
 
-| Piece | File | What it is |
-|-------|------|------------|
-| **The Treaty** | [Decentralized Commons Treaty.md](Decentralized%20Commons%20Treaty.md) | Principles, technical standards, governance, ratification |
-| **The Oath** | [THE-OATH-v1.0.md](roundtable/THE-OATH-v1.0.md) | The sworn commitments and Gate Tests — who may sit |
-| **The Table** | [ROUND-TABLE-CHARTER-v1.0.md](roundtable/ROUND-TABLE-CHARTER-v1.0.md) + [LAW-OF-THE-TABLE-v1.0.md](roundtable/LAW-OF-THE-TABLE-v1.0.md) | Seats, powers, limits, recall, succession |
+The internet was designed as an open, distributed network, yet power has concentrated in a handful of corporate platforms. Decentralized technologies exist but remain fragmented silos. No single project can decentralize the web alone.
 
-## The Table in One Breath
+**The barrier is not technical — it is social coordination.**
 
-Three kinds of seat, all equal, all recallable:
+The Decentralized Commons Treaty is the answer to that barrier: common principles, shared technical standards, community governance, and dispute resolution without courts.
 
-- **Knights** — values-vetted organizations (foundations, privacy-first companies, open research bodies) bringing funding, legal muscle, servers, and legitimacy. Vetted by mechanical Gate Tests: no entity whose wealth derives from data extraction, ad-tech, or lock-in may sit, no matter how large the donation.
-- **Arthurs** — individuals of public standing whose reputation is the collateral. Trusted elders: scientists, communicators, builders.
-- **Heralds** — elected by signatories; they hold one power, the recall.
+## The Round Table
 
-The **Stone** (core principles) changes only by full community process. The **Mycelium** (standards, mechanics, funding models) evolves rapidly by seated members, within the Stone. And the Table itself is forkable — if it is ever captured, the community forks it, and the best fork wins. The commons must always have a shield, even if it is not this shield.
+A treaty without defenders is a wall without soldiers. The Round Table is the institution that brings power, resources, and legitimacy to defend the commons — without becoming a new center of power to be captured.
+
+Read the full institutional documents:
+
+- [`roundtable/ROUND-TABLE-CHARTER-v1.0.md`](roundtable/ROUND-TABLE-CHARTER-v1.0.md) — purpose, doctrine, seats
+- [`roundtable/THE-OATH-v1.0.md`](roundtable/THE-OATH-v1.0.md) — the sworn commitments and the Gate Tests
+- [`roundtable/LAW-OF-THE-TABLE-v1.0.md`](roundtable/LAW-OF-THE-TABLE-v1.0.md) — decision layers, recall, succession
+
+### The Two-Layer Doctrine
+
+**The Stone** (immutable core): the seven principles. Changed only by full amendment process. The philosophy stays guarded.
+
+**The Mycelium** (adaptive layer): standards, mechanics, funding models. Rapidly evolvable by seated members to meet real-world needs. The implementation stays alive.
+
+Aligned organizations are invited to shape the mycelium and defend the stone — **not** to own either.
+
+### Seats
+
+- **Knights** — values-vetted organizations (foundations, privacy companies, open-research institutions) bringing funding, legal muscle, and infrastructure.
+- **Arthurs** — trusted individuals of public standing. Reputation is the collateral.
+- **Heralds** — elected community representatives holding the recall.
+
+All seats equal. All recallable. No head of the table.
+
+### The Gate
+
+Entry is by Oath and by mechanical test: does your power come *from the commons*, or from *harvesting it*? Entities built on data extraction, attention monetization, or proprietary lock-in cannot buy a seat — regardless of donations. Contributions that arrive with strings, naming rights, or photographers do not qualify.
 
 ## Quick Start
 
-1. **Read the Treaty.**
-2. **Become a Signatory:** open a PR adding yourself to signatories/registry.md — no permission required, just show up.
-3. **Take a Seat:** organizations and individuals of standing may petition for a seat by publishing the Oath (a PR to roundtable/seats/ declaring your stakes and passing the Gate Tests).
-4. **Propose changes:** Mycelium-level changes via PR to this repo (30-day comment); Stone-level changes via the Article III amendment process (6-month comment).
+1. **Read the Treaty** — start with [`Decentralized Commons Treaty.md`](Decentralized%20Commons%20Treaty.md), then the Round Table documents.
+2. **Join the conversation** — open an Issue, or submit a Pull Request with improvements.
+3. **Ratify the Treaty** — add your name to `signatories/`, submit a PR. No permission required. Just show up.
+4. **Take a seat** — organizations and individuals aligned with the principles may seek a seat at the Round Table by swearing the Oath and passing the Gate Tests.
 
-## Status
+## Key Documents
 
-- Drafted: August 2026. Open for comment through August 2027.
-- Round Table v1.0 inked: December 2026. No one is seated yet. The chairs are waiting.
+| File | Description |
+|------|-------------|
+| `Decentralized Commons Treaty.md` | The full Treaty text |
+| `roundtable/` | The Round Table: charter, oath, law |
+| `signatories/` | Public registry of Signatories |
+| `governance/` | Steward selection, amendments, disputes |
+| `standards/` | Technical specifications (CIDs, DHTs, storage) |
+| `rfcs/` | Formal proposals and amendments |
+| `meeting-notes/` | Records of summits and discussions |
 
-## License
+## Principles
 
-Notice of Public Commons (see NOTICE block in the Treaty and this repo's documents). Share freely, build upon it, never sell it, never claim it as your own.
+Interoperability First — Interest-Neutral Stewardship — People Govern — Transparency — Forkability — Iterative Evolution — Preservation of History
 
-**The table has empty seats. Pull one up.**
+## Roadmap
+
+| Phase | Timeline | Milestone |
+|-------|----------|-----------|
+| Phase 1 | Months 0–12 | Gather signatories, establish Steward, open comment |
+| Phase 2 | Months 12–24 | Finalize Treaty, publish RFCs, first convocation of the Round Table |
+| Phase 3 | Years 2–5 | Build reference implementations |
+| Phase 4 | Years 5–10 | Widespread adoption, iterate |
+
+## How to Contribute
+
+Fork → branch → PR → discuss. Technical, editorial, or governance-related — all welcome. See [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## Acknowledgments
+
+This Treaty builds on the work of: The Internet Archive and Brewster Kahle, The Filecoin Foundation, The IRTF's DINRG, The DWeb community and the 2016 Decentralized Web Summit, and countless builders, archivists, and advocates for an open web.
+
+---
+
+*The commons belongs to everyone. The Table has empty seats. Pull up a chair.*
