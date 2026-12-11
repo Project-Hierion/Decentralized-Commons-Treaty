@@ -31,8 +31,8 @@ The **Stone** (core principles) changes only by full community process. The **My
 ## Quick Start
 
 1. **Read the Treaty.**
-2. **Become a Signatory:** open a PR adding yourself to  — no permission required, just show up.
-3. **Take a Seat:** organizations and individuals of standing may petition for a seat by publishing the Oath (a PR to  declaring your stakes and passing the Gate Tests).
+2. **Become a Signatory:** open a PR adding yourself to signatories/registry.md — no permission required, just show up.
+3. **Take a Seat:** organizations and individuals of standing may petition for a seat by publishing the Oath (a PR to roundtable/seats/ declaring your stakes and passing the Gate Tests).
 4. **Propose changes:** Mycelium-level changes via PR to this repo (30-day comment); Stone-level changes via the Article III amendment process (6-month comment).
 
 ## Status
