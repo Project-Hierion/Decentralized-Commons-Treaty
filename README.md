@@ -1,156 +1,47 @@
-
----
-
->NOTICE OF PUBLIC COMMONS
-
->This document is a work of the community, for the community.
-
->-You may share and distribute it freely.
-
->-You may not sell it or use it commercially without the explicit consent of the active Signatories.
-
->-You may propose amendments through the process defined in Article III.
-
->-You may not publish modified versions as "The Decentralized Commons Treaty"—only the official version maintained by the Steward carries that name.
-
->Enforcement of these terms lies with the community, not with any court or legal system.
-
----
-
 # The Decentralized Commons Treaty
 
-A non-commercial, community-governed social contract for the decentralized web. Protected against exploitation, open for participation.
+> A non-commercial, community-governed social contract for the decentralized web — now with a Round Table: an open seat, forkable institution to defend it.
 
-Building the decentralized commons, together.
+**The commons belongs to everyone. Protected against exploitation. Open for participation.**
 
-# Overview
+This repository contains the Decentralized Commons Treaty — a social contract for an interoperable, resilient, people-governed decentralized web — and the Round Table, the coordination layer that lets aligned organizations and trusted individuals defend it together.
 
-This repository contains the Decentralized Commons Treaty — a social contract for an interoperable, resilient, and people-governed decentralized web.
+## Why
 
-The Treaty establishes:
+The internet was designed as an open network, yet power concentrated in a handful of corporate platforms. Decentralized technologies exist but remain fragmented silos. The barrier is not technical — it is social coordination.
 
-Common principles for decentralized infrastructure
+## The Three Pieces
 
-Technical standards (CIDs, naming, storage, identity)
+| Piece | File | What it is |
+|-------|------|------------|
+| **The Treaty** | [](Decentralized%20Commons%20Treaty.md) | Principles, technical standards, governance, ratification |
+| **The Oath** | [](roundtable/THE-OATH-v1.0.md) | The sworn commitments and Gate Tests — who may sit |
+| **The Table** | [](roundtable/ROUND-TABLE-CHARTER-v1.0.md) + [](roundtable/LAW-OF-THE-TABLE-v1.0.md) | Seats, powers, limits, recall, succession |
 
-Governance model (community-driven, interest-neutral Steward)
+## The Table in One Breath
 
-Dispute resolution (community-enforced, not legal)
+Three kinds of seat, all equal, all recallable:
 
-Non-commercial protection (the text belongs to the commons)
+- **Knights** — values-vetted organizations (foundations, privacy-first companies, open research bodies) bringing funding, legal muscle, servers, and legitimacy. Vetted by mechanical Gate Tests: no entity whose wealth derives from data extraction, ad-tech, or lock-in may sit, no matter how large the donation.
+- **Arthurs** — individuals of public standing whose reputation is the collateral. Trusted elders: scientists, communicators, builders.
+- **Heralds** — elected by signatories; they hold one power, the recall.
 
-Key Documents
-```
-File	Description
-treaty.md	The full Treaty text
-signatories/	Public registry of Signatories
-governance/	Details on Steward selection, amendments, disputes
-standards/	Technical specifications (CIDs, DHTs, storage)
-rfcs/	Formal proposals and amendments
-meeting-notes/	Records of summits and discussions
-```
+The **Stone** (core principles) changes only by full community process. The **Mycelium** (standards, mechanics, funding models) evolves rapidly by seated members, within the Stone. And the Table itself is forkable — if it is ever captured, the community forks it, and the best fork wins. The commons must always have a shield, even if it is not this shield.
 
-# Quick Start
+## Quick Start
 
-1. Read the Treaty
-Start with treaty.md to understand the principles, commitments, and governance structure.
+1. **Read the Treaty.**
+2. **Become a Signatory:** open a PR adding yourself to  — no permission required, just show up.
+3. **Take a Seat:** organizations and individuals of standing may petition for a seat by publishing the Oath (a PR to  declaring your stakes and passing the Gate Tests).
+4. **Propose changes:** Mycelium-level changes via PR to this repo (30-day comment); Stone-level changes via the Article III amendment process (6-month comment).
 
-2. Join the Conversation
-Open an Issue to ask questions or propose changes.
+## Status
 
-Submit a Pull Request with improvements to the Treaty or standards.
+- Drafted: August 2026. Open for comment through August 2027.
+- Round Table v1.0 inked: December 2026. No one is seated yet. The chairs are waiting.
 
-3. Ratify the Treaty
-To become a Signatory:
+## License
 
-Add your name/project to signatories/registry.md
+Notice of Public Commons (see NOTICE block in the Treaty and this repo's documents). Share freely, build upon it, never sell it, never claim it as your own.
 
-Submit a Pull Request
-
-The community will review and merge
-
-No permission required. Just show up.
-
-# Principles
-
-Interoperability First — No proprietary lock-in
-
-Interest-Neutral Stewardship — Steward has no financial stake
-
-People Govern — Rough consensus, no corporate veto
-
-Transparency — All decisions are public
-
-Forkability — Any group may fork and improve
-
-Iterative Evolution — The Treaty is never finished
-
-Preservation of History — Permanent, tamper-resistant knowledge
-
-# Notice of Public Commons
-
-This document is a work of the community, for the community.
-
-You may share and distribute it freely.
-
-You may not sell it or use it commercially.
-
-You may propose amendments through the community process.
-
-You may not publish modified versions as "The Decentralized Commons Treaty."
-
-Enforcement lies with the community, not with any court or legal system.
-
-# Roadmap
-
--Phase	Timeline	Milestone
--Phase 1	Months 0–12	Gather signatories, establish Steward, open comment
--Phase 2	Months 12–24	Finalize Treaty, publish RFCs
--Phase 3	Years 2–5	Build reference implementations
--Phase 4	Years 5–10	Widespread adoption, iterate
-
-# How to Contribute
-
-Fork the repository
-
-Create a branch for your changes
-
-Submit a Pull Request with a clear description of your proposal
-
-Engage in the discussion on your PR
-
-All contributions are welcome — technical, editorial, or governance-related.
-
-See CONTRIBUTING.md for full guidelines.
-
-# License
-
-This Treaty is dedicated to the public good under the Notice of Public Commons (see above).
-
-The text may not be sold or used commercially. Modifications are permitted only through the amendment process defined in the Treaty.
-
-This is a social contract, not a legal instrument. Enforcement lies with the community.
-
-# Contact
-
-Issues: GitHub Issues
-
-Discussions: GitHub Discussions
-
-Email: steward@decentralized-commons.org (placeholder until established)
-
-# Acknowledgments
-
-This Treaty builds on the work of:
-
-The Internet Archive and Brewster Kahle
-
-The Filecoin Foundation
-
-The IRTF's DINRG (Decentralized Internet Infrastructure Research Group)
-
-The DWeb community and the 2016 Decentralized Web Summit
-
-Countless builders, archivists, and advocates for an open web
-
-The commons belongs to everyone. Join us.
+**The table has empty seats. Pull one up.**
